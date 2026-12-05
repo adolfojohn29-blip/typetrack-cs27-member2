@@ -1,0 +1,346 @@
+test_health_endpoint (test_app.TestApplication.test_health_endpoint)
+Check if the database connection works. ... ok
+test_home_route (test_app.TestApplication.test_home_route)
+Check if the main application route works. ... ok
+test_missing_secret_key (test_app.TestApplication.test_missing_secret_key)
+Reject application configuration without a secret. ... ok
+test_unknown_route (test_app.TestApplication.test_unknown_route)
+Check if an unknown page returns 404. ... ok
+test_duplicate_registration (test_auth.TestAuthentication.test_duplicate_registration) ... ok
+test_inactive_account (test_auth.TestAuthentication.test_inactive_account) ... ok
+test_instructor_login (test_auth.TestAuthentication.test_instructor_login) ... ok
+test_instructor_role_injection (test_auth.TestAuthentication.test_instructor_role_injection) ... ok
+test_invalid_content_type (test_auth.TestAuthentication.test_invalid_content_type) ... ok
+test_invalid_json (test_auth.TestAuthentication.test_invalid_json) ... ok
+test_invalid_registration (test_auth.TestAuthentication.test_invalid_registration) ... ok
+test_login_and_logout (test_auth.TestAuthentication.test_login_and_logout) ... ok
+test_missing_csrf_token (test_auth.TestAuthentication.test_missing_csrf_token) ... ok
+test_registration (test_auth.TestAuthentication.test_registration) ... ok
+test_unauthenticated_profile (test_auth.TestAuthentication.test_unauthenticated_profile) ... ok
+test_wrong_password (test_auth.TestAuthentication.test_wrong_password) ... ok
+test_class_list_permissions (test_classroom.TestClassroomAPI.test_class_list_permissions) ... ok
+test_create_class (test_classroom.TestClassroomAPI.test_create_class) ... ok
+test_duplicate_enrollment (test_classroom.TestClassroomAPI.test_duplicate_enrollment) ... ok
+test_instructor_cannot_join_class (test_classroom.TestClassroomAPI.test_instructor_cannot_join_class) ... ok
+test_invalid_class_input (test_classroom.TestClassroomAPI.test_invalid_class_input) ... ok
+test_invalid_join_code (test_classroom.TestClassroomAPI.test_invalid_join_code) ... ok
+test_invalid_pagination (test_classroom.TestClassroomAPI.test_invalid_pagination) ... ok
+test_join_class (test_classroom.TestClassroomAPI.test_join_class) ... ok
+test_missing_csrf (test_classroom.TestClassroomAPI.test_missing_csrf) ... ok
+test_other_instructor_cannot_view_members (test_classroom.TestClassroomAPI.test_other_instructor_cannot_view_members) ... ok
+test_owner_can_view_members (test_classroom.TestClassroomAPI.test_owner_can_view_members) ... ok
+test_student_cannot_create_class (test_classroom.TestClassroomAPI.test_student_cannot_create_class) ... ok
+test_student_cannot_view_members (test_classroom.TestClassroomAPI.test_student_cannot_view_members) ... ok
+test_unauthenticated_access (test_classroom.TestClassroomAPI.test_unauthenticated_access) ... ok
+test_unknown_join_code (test_classroom.TestClassroomAPI.test_unknown_join_code) ... ok
+test_valid_pagination (test_classroom.TestClassroomAPI.test_valid_pagination) ... ok
+test_create_classroom (test_models.TestModels.test_create_classroom) ... ok
+test_create_membership (test_models.TestModels.test_create_membership) ... ok
+test_create_user (test_models.TestModels.test_create_user) ... ok
+test_duplicate_email (test_models.TestModels.test_duplicate_email) ... ok
+test_duplicate_membership (test_models.TestModels.test_duplicate_membership) ... ok
+test_email_normalization (test_models.TestModels.test_email_normalization) ... ok
+test_empty_password (test_models.TestModels.test_empty_password) ... ok
+test_foreign_keys_enabled (test_models.TestModels.test_foreign_keys_enabled) ... ok
+test_invalid_foreign_key (test_models.TestModels.test_invalid_foreign_key) ... ok
+test_invalid_role (test_models.TestModels.test_invalid_role) ... ok
+test_password_hashing (test_models.TestModels.test_password_hashing) ... ok
+test_user_role_methods (test_models.TestModels.test_user_role_methods) ... ok
+test_cache_requires_found_payload (test_operation_models.TestOperationModels.test_cache_requires_found_payload) ... ok
+test_cache_word_normalization (test_operation_models.TestOperationModels.test_cache_word_normalization) ... ok
+test_create_pipeline_run (test_operation_models.TestOperationModels.test_create_pipeline_run) ... ok
+test_create_stage_log (test_operation_models.TestOperationModels.test_create_stage_log) ... ok
+test_duplicate_stage_log (test_operation_models.TestOperationModels.test_duplicate_stage_log) ... ok
+test_invalid_cache_expiration (test_operation_models.TestOperationModels.test_invalid_cache_expiration) ... ok
+test_invalid_dictionary_word (test_operation_models.TestOperationModels.test_invalid_dictionary_word) ... ok
+test_invalid_pipeline_actor (test_operation_models.TestOperationModels.test_invalid_pipeline_actor) ... ok
+test_invalid_pipeline_state (test_operation_models.TestOperationModels.test_invalid_pipeline_state) ... ok
+test_invalid_stage_values (test_operation_models.TestOperationModels.test_invalid_stage_values) ... ok
+test_not_found_cache (test_operation_models.TestOperationModels.test_not_found_cache) ... ok
+test_pipeline_log_cascade (test_operation_models.TestOperationModels.test_pipeline_log_cascade) ... ok
+test_archive_practice_text (test_typing_models.TestTypingModels.test_archive_practice_text) ... ok
+test_completed_attempt (test_typing_models.TestTypingModels.test_completed_attempt) ... ok
+test_create_character_error (test_typing_models.TestTypingModels.test_create_character_error) ... ok
+test_create_practice_text (test_typing_models.TestTypingModels.test_create_practice_text) ... ok
+test_create_started_attempt (test_typing_models.TestTypingModels.test_create_started_attempt) ... ok
+test_duplicate_character_error (test_typing_models.TestTypingModels.test_duplicate_character_error) ... ok
+test_incomplete_benchmark_pair (test_typing_models.TestTypingModels.test_incomplete_benchmark_pair) ... ok
+test_invalid_accuracy (test_typing_models.TestTypingModels.test_invalid_accuracy) ... ok
+test_invalid_character_error_count (test_typing_models.TestTypingModels.test_invalid_character_error_count) ... ok
+test_invalid_difficulty (test_typing_models.TestTypingModels.test_invalid_difficulty) ... ok
+test_invalid_duration (test_typing_models.TestTypingModels.test_invalid_duration) ... ok
+test_missing_completed_scores (test_typing_models.TestTypingModels.test_missing_completed_scores) ... ok
+test_ranked_attempt_requires_class_and_benchmark (test_typing_models.TestTypingModels.test_ranked_attempt_requires_class_and_benchmark) ... ok
+test_snapshot_preserves_original_text (test_typing_models.TestTypingModels.test_snapshot_preserves_original_text) ... ok
+
+----------------------------------------------------------------------
+Ran 70 tests in 32.299s
+
+OK
+
+=== FINAL MEMBER 1 BACKEND VERIFICATION ===
+Date: December 4, 2026
+Backend commit: 978fdcd
+
+Ran 115 tests in 94.113s
+OK
+
+Passed: 115
+Failures: 0
+Errors: 0
+Seed verification: 20/20
+Fixed benchmarks: 3/3
+Database tables: 9/9
+
+Evidence:
+docs/screenshots/28_security_test_results.png
+docs/screenshots/29_final_backend_test_results.png
+
+
+=== MEMBER 2 LOCAL VERIFICATION ===
+$ python -m unittest discover -s tests -v
+test_health_endpoint (test_app.TestApplication.test_health_endpoint)
+Check if the database connection works. ... ok
+test_home_route (test_app.TestApplication.test_home_route)
+Check if the main application route works. ... ok
+test_missing_secret_key (test_app.TestApplication.test_missing_secret_key)
+Reject application configuration without a secret. ... ok
+test_unknown_route (test_app.TestApplication.test_unknown_route)
+Check if an unknown page returns 404. ... ok
+test_duplicate_registration (test_auth.TestAuthentication.test_duplicate_registration) ... ok
+test_inactive_account (test_auth.TestAuthentication.test_inactive_account) ... ok
+test_instructor_login (test_auth.TestAuthentication.test_instructor_login) ... ok
+test_instructor_role_injection (test_auth.TestAuthentication.test_instructor_role_injection) ... ok
+test_invalid_content_type (test_auth.TestAuthentication.test_invalid_content_type) ... ok
+test_invalid_json (test_auth.TestAuthentication.test_invalid_json) ... ok
+test_invalid_registration (test_auth.TestAuthentication.test_invalid_registration) ... ok
+test_login_and_logout (test_auth.TestAuthentication.test_login_and_logout) ... ok
+test_missing_csrf_token (test_auth.TestAuthentication.test_missing_csrf_token) ... ok
+test_registration (test_auth.TestAuthentication.test_registration) ... ok
+test_unauthenticated_profile (test_auth.TestAuthentication.test_unauthenticated_profile) ... ok
+test_wrong_password (test_auth.TestAuthentication.test_wrong_password) ... ok
+test_class_list_permissions (test_classroom.TestClassroomAPI.test_class_list_permissions) ... ok
+test_create_class (test_classroom.TestClassroomAPI.test_create_class) ... ok
+test_duplicate_enrollment (test_classroom.TestClassroomAPI.test_duplicate_enrollment) ... ok
+test_instructor_cannot_join_class (test_classroom.TestClassroomAPI.test_instructor_cannot_join_class) ... ok
+test_invalid_class_input (test_classroom.TestClassroomAPI.test_invalid_class_input) ... ok
+test_invalid_join_code (test_classroom.TestClassroomAPI.test_invalid_join_code) ... ok
+test_invalid_pagination (test_classroom.TestClassroomAPI.test_invalid_pagination) ... ok
+test_join_class (test_classroom.TestClassroomAPI.test_join_class) ... ok
+test_missing_csrf (test_classroom.TestClassroomAPI.test_missing_csrf) ... ok
+test_other_instructor_cannot_view_members (test_classroom.TestClassroomAPI.test_other_instructor_cannot_view_members) ... ok
+test_owner_can_view_members (test_classroom.TestClassroomAPI.test_owner_can_view_members) ... ok
+test_student_cannot_create_class (test_classroom.TestClassroomAPI.test_student_cannot_create_class) ... ok
+test_student_cannot_view_members (test_classroom.TestClassroomAPI.test_student_cannot_view_members) ... ok
+test_unauthenticated_access (test_classroom.TestClassroomAPI.test_unauthenticated_access) ... ok
+test_unknown_join_code (test_classroom.TestClassroomAPI.test_unknown_join_code) ... ok
+test_valid_pagination (test_classroom.TestClassroomAPI.test_valid_pagination) ... ok
+test_create_classroom (test_models.TestModels.test_create_classroom) ... ok
+test_create_membership (test_models.TestModels.test_create_membership) ... ok
+test_create_user (test_models.TestModels.test_create_user) ... ok
+test_duplicate_email (test_models.TestModels.test_duplicate_email) ... ok
+test_duplicate_membership (test_models.TestModels.test_duplicate_membership) ... ok
+test_email_normalization (test_models.TestModels.test_email_normalization) ... ok
+test_empty_password (test_models.TestModels.test_empty_password) ... ok
+test_foreign_keys_enabled (test_models.TestModels.test_foreign_keys_enabled) ... ok
+test_invalid_foreign_key (test_models.TestModels.test_invalid_foreign_key) ... ok
+test_invalid_role (test_models.TestModels.test_invalid_role) ... ok
+test_password_hashing (test_models.TestModels.test_password_hashing) ... ok
+test_user_role_methods (test_models.TestModels.test_user_role_methods) ... ok
+test_cache_requires_found_payload (test_operation_models.TestOperationModels.test_cache_requires_found_payload) ... ok
+test_cache_word_normalization (test_operation_models.TestOperationModels.test_cache_word_normalization) ... ok
+test_create_pipeline_run (test_operation_models.TestOperationModels.test_create_pipeline_run) ... ok
+test_create_stage_log (test_operation_models.TestOperationModels.test_create_stage_log) ... ok
+test_duplicate_stage_log (test_operation_models.TestOperationModels.test_duplicate_stage_log) ... ok
+test_invalid_cache_expiration (test_operation_models.TestOperationModels.test_invalid_cache_expiration) ... ok
+test_invalid_dictionary_word (test_operation_models.TestOperationModels.test_invalid_dictionary_word) ... ok
+test_invalid_pipeline_actor (test_operation_models.TestOperationModels.test_invalid_pipeline_actor) ... ok
+test_invalid_pipeline_state (test_operation_models.TestOperationModels.test_invalid_pipeline_state) ... ok
+test_invalid_stage_values (test_operation_models.TestOperationModels.test_invalid_stage_values) ... ok
+test_not_found_cache (test_operation_models.TestOperationModels.test_not_found_cache) ... ok
+test_pipeline_log_cascade (test_operation_models.TestOperationModels.test_pipeline_log_cascade) ... ok
+test_archive_referenced_passage (test_practice_text.TestPracticeTextAPI.test_archive_referenced_passage) ... ok
+test_benchmark_protection (test_practice_text.TestPracticeTextAPI.test_benchmark_protection) ... ok
+test_content_boundaries (test_practice_text.TestPracticeTextAPI.test_content_boundaries) ... ok
+test_create_passage (test_practice_text.TestPracticeTextAPI.test_create_passage) ... ok
+test_delete_rejects_body (test_practice_text.TestPracticeTextAPI.test_delete_rejects_body) ... ok
+test_delete_unused_passage (test_practice_text.TestPracticeTextAPI.test_delete_unused_passage) ... ok
+test_difficulty_filter (test_practice_text.TestPracticeTextAPI.test_difficulty_filter) ... ok
+test_get_passage (test_practice_text.TestPracticeTextAPI.test_get_passage) ... ok
+test_invalid_content_type (test_practice_text.TestPracticeTextAPI.test_invalid_content_type) ... ok
+test_invalid_filters_and_pagination (test_practice_text.TestPracticeTextAPI.test_invalid_filters_and_pagination) ... ok
+test_invalid_passage (test_practice_text.TestPracticeTextAPI.test_invalid_passage) ... ok
+test_list_passages (test_practice_text.TestPracticeTextAPI.test_list_passages) ... ok
+test_missing_csrf (test_practice_text.TestPracticeTextAPI.test_missing_csrf) ... ok
+test_other_instructor_cannot_modify (test_practice_text.TestPracticeTextAPI.test_other_instructor_cannot_modify) ... ok
+test_owner_can_read_archived_passage (test_practice_text.TestPracticeTextAPI.test_owner_can_read_archived_passage) ... ok
+test_preserve_content_spaces (test_practice_text.TestPracticeTextAPI.test_preserve_content_spaces) ... ok
+test_ranked_filter (test_practice_text.TestPracticeTextAPI.test_ranked_filter) ... ok
+test_student_cannot_modify_passages (test_practice_text.TestPracticeTextAPI.test_student_cannot_modify_passages) ... ok
+test_student_cannot_read_archived_passage (test_practice_text.TestPracticeTextAPI.test_student_cannot_read_archived_passage) ... ok
+test_student_cannot_use_owned_scope (test_practice_text.TestPracticeTextAPI.test_student_cannot_use_owned_scope) ... ok
+test_unauthenticated_access (test_practice_text.TestPracticeTextAPI.test_unauthenticated_access) ... ok
+test_unknown_passage (test_practice_text.TestPracticeTextAPI.test_unknown_passage) ... ok
+test_update_owned_passage (test_practice_text.TestPracticeTextAPI.test_update_owned_passage) ... ok
+test_update_preserves_snapshot (test_practice_text.TestPracticeTextAPI.test_update_preserves_snapshot) ... ok
+test_valid_pagination (test_practice_text.TestPracticeTextAPI.test_valid_pagination) ... ok
+test_duplicate_instructor (test_provision_instructor.TestInstructorProvisioning.test_duplicate_instructor) ... ok
+test_existing_student_not_promoted (test_provision_instructor.TestInstructorProvisioning.test_existing_student_not_promoted) ... ok
+test_invalid_email (test_provision_instructor.TestInstructorProvisioning.test_invalid_email) ... ok
+test_invalid_name (test_provision_instructor.TestInstructorProvisioning.test_invalid_name) ... ok
+test_invalid_password (test_provision_instructor.TestInstructorProvisioning.test_invalid_password) ... ok
+test_password_confirmation_mismatch (test_provision_instructor.TestInstructorProvisioning.test_password_confirmation_mismatch) ... ok
+test_provisioned_instructor_can_login (test_provision_instructor.TestInstructorProvisioning.test_provisioned_instructor_can_login) ... ok
+test_valid_instructor (test_provision_instructor.TestInstructorProvisioning.test_valid_instructor) ... ok
+test_development_configuration (test_security.TestSecurity.test_development_configuration) ... ok
+test_login_rate_limit (test_security.TestSecurity.test_login_rate_limit) ... ok
+test_production_rejects_sqlite (test_security.TestSecurity.test_production_rejects_sqlite) ... ok
+test_production_requires_database_url (test_security.TestSecurity.test_production_requires_database_url) ... ok
+test_production_secure_cookies (test_security.TestSecurity.test_production_secure_cookies) ... ok
+test_rate_limit_window_resets (test_security.TestSecurity.test_rate_limit_window_resets) ... ok
+test_registration_rate_limit (test_security.TestSecurity.test_registration_rate_limit) ... ok
+test_benchmark_conflict_preserves_data (test_seed.TestSampleData.test_benchmark_conflict_preserves_data) ... ok
+test_invalid_seed_password (test_seed.TestSampleData.test_invalid_seed_password) ... ok
+test_seed_benchmarks (test_seed.TestSampleData.test_seed_benchmarks) ... ok
+test_seed_is_idempotent (test_seed.TestSampleData.test_seed_is_idempotent) ... ok
+test_seed_record_counts (test_seed.TestSampleData.test_seed_record_counts) ... ok
+test_archive_practice_text (test_typing_models.TestTypingModels.test_archive_practice_text) ... ok
+test_completed_attempt (test_typing_models.TestTypingModels.test_completed_attempt) ... ok
+test_create_character_error (test_typing_models.TestTypingModels.test_create_character_error) ... ok
+test_create_practice_text (test_typing_models.TestTypingModels.test_create_practice_text) ... ok
+test_create_started_attempt (test_typing_models.TestTypingModels.test_create_started_attempt) ... ok
+test_duplicate_character_error (test_typing_models.TestTypingModels.test_duplicate_character_error) ... ok
+test_incomplete_benchmark_pair (test_typing_models.TestTypingModels.test_incomplete_benchmark_pair) ... ok
+test_invalid_accuracy (test_typing_models.TestTypingModels.test_invalid_accuracy) ... ok
+test_invalid_character_error_count (test_typing_models.TestTypingModels.test_invalid_character_error_count) ... ok
+test_invalid_difficulty (test_typing_models.TestTypingModels.test_invalid_difficulty) ... ok
+test_invalid_duration (test_typing_models.TestTypingModels.test_invalid_duration) ... ok
+test_missing_completed_scores (test_typing_models.TestTypingModels.test_missing_completed_scores) ... ok
+test_ranked_attempt_requires_class_and_benchmark (test_typing_models.TestTypingModels.test_ranked_attempt_requires_class_and_benchmark) ... ok
+test_snapshot_preserves_original_text (test_typing_models.TestTypingModels.test_snapshot_preserves_original_text) ... ok
+test_backspace_replay (test_typing_pipeline.TestScoring.test_backspace_replay) ... ok
+test_case_spaces_and_empty_backspace (test_typing_pipeline.TestScoring.test_case_spaces_and_empty_backspace) ... ok
+test_invalid_events (test_typing_pipeline.TestScoring.test_invalid_events) ... ok
+test_reference_scores (test_typing_pipeline.TestScoring.test_reference_scores) ... ok
+test_cancel_preserves_row (test_typing_pipeline.TestTypingPipeline.test_cancel_preserves_row) ... ok
+test_concurrent_submit_has_single_winner (test_typing_pipeline.TestTypingPipeline.test_concurrent_submit_has_single_winner) ... ok
+test_deadline_and_grace_boundary (test_typing_pipeline.TestTypingPipeline.test_deadline_and_grace_boundary) ... ok
+test_dictionary_success_cache_stale_and_negative (test_typing_pipeline.TestTypingPipeline.test_dictionary_success_cache_stale_and_negative) ... ok
+test_failed_validation_keeps_logs (test_typing_pipeline.TestTypingPipeline.test_failed_validation_keeps_logs) ... ok
+test_store_rollback_and_serve_failure (test_typing_pipeline.TestTypingPipeline.test_store_rollback_and_serve_failure) ... ok
+test_web_lifecycle_and_visibility (test_typing_pipeline.TestTypingPipeline.test_web_lifecycle_and_visibility) ... ok
+
+----------------------------------------------------------------------
+Ran 126 tests in 38.770s
+
+OK
+
+$ python -m flask --app app db upgrade
+INFO  [alembic.runtime.migration] Context impl SQLiteImpl.
+INFO  [alembic.runtime.migration] Will assume non-transactional DDL.
+INFO  [alembic.runtime.migration] Running upgrade  -> b6ea55d6d58e, Create users classes and class memberships
+INFO  [alembic.runtime.migration] Running upgrade b6ea55d6d58e -> a625f646d035, Create practice texts typing attempts and character errors
+INFO  [alembic.runtime.migration] Running upgrade a625f646d035 -> 259cc4af871a, Create pipeline runs stage logs and dictionary cache
+
+$ python -m scripts.seed --typing
+TypeTrack - Initial Sample Data Seeder
+--------------------------------------
+
+Sample records available:
+sample_students: 20
+sample_instructors: 20
+sample_classrooms: 20
+sample_memberships: 60
+sample_practice_texts: 30
+completed_typing_fixtures: 120
+fixture_character_errors: 240
+fixture_pipeline_runs: 120
+fixture_stage_logs: 720
+
+Sample data seeding successful.
+
+$ python -m scripts.verify_seed --typing
+=== SAMPLE RECORD VERIFICATION ===
+[PASS] Sample students: 20 (Expected: 20)
+[PASS] Sample instructors: 20 (Expected: 20)
+[PASS] Sample classrooms: 20 (Expected: 20)
+[PASS] Sample memberships: 60 (Expected: 60)
+[PASS] Sample practice texts: 30 (Expected: 30)
+
+=== DIFFICULTY AND BENCHMARK VERIFICATION ===
+[PASS] Beginner active passages: 10 (Expected: 10)
+[PASS] Beginner active benchmarks: 1 (Expected: 1)
+[PASS] Benchmark key: cs27-beginner (Expected: cs27-beginner)
+[PASS] Benchmark revision: 1 (Expected: 1)
+[PASS] Fixed benchmark content preserved: True (Expected: True)
+[PASS] Intermediate active passages: 10 (Expected: 10)
+[PASS] Intermediate active benchmarks: 1 (Expected: 1)
+[PASS] Benchmark key: cs27-intermediate (Expected: cs27-intermediate)
+[PASS] Benchmark revision: 1 (Expected: 1)
+[PASS] Fixed benchmark content preserved: True (Expected: True)
+[PASS] Advanced active passages: 10 (Expected: 10)
+[PASS] Advanced active benchmarks: 1 (Expected: 1)
+[PASS] Benchmark key: cs27-advanced (Expected: cs27-advanced)
+[PASS] Benchmark revision: 1 (Expected: 1)
+[PASS] Fixed benchmark content preserved: True (Expected: True)
+
+=== FOUNDATION VERIFICATION SUMMARY ===
+Passed checks: 20/20
+Initial sample database verification PASSED.
+completed_typing_fixtures: 120
+fixture_character_errors: 240
+fixture_pipeline_runs: 120
+fixture_stage_logs: 720
+
+$ python -m pipeline.run
+data/processed/practice.json | 0.40 WPM | 66.67% accuracy
+
+$ python -m scripts.seed --typing  [repeat]
+TypeTrack - Initial Sample Data Seeder
+--------------------------------------
+
+Sample records available:
+sample_students: 20
+sample_instructors: 20
+sample_classrooms: 20
+sample_memberships: 60
+sample_practice_texts: 30
+completed_typing_fixtures: 120
+fixture_character_errors: 240
+fixture_pipeline_runs: 120
+fixture_stage_logs: 720
+
+Sample data seeding successful.
+
+$ python -m scripts.verify_seed --typing  [repeat]
+=== SAMPLE RECORD VERIFICATION ===
+[PASS] Sample students: 20 (Expected: 20)
+[PASS] Sample instructors: 20 (Expected: 20)
+[PASS] Sample classrooms: 20 (Expected: 20)
+[PASS] Sample memberships: 60 (Expected: 60)
+[PASS] Sample practice texts: 30 (Expected: 30)
+
+=== DIFFICULTY AND BENCHMARK VERIFICATION ===
+[PASS] Beginner active passages: 10 (Expected: 10)
+[PASS] Beginner active benchmarks: 1 (Expected: 1)
+[PASS] Benchmark key: cs27-beginner (Expected: cs27-beginner)
+[PASS] Benchmark revision: 1 (Expected: 1)
+[PASS] Fixed benchmark content preserved: True (Expected: True)
+[PASS] Intermediate active passages: 10 (Expected: 10)
+[PASS] Intermediate active benchmarks: 1 (Expected: 1)
+[PASS] Benchmark key: cs27-intermediate (Expected: cs27-intermediate)
+[PASS] Benchmark revision: 1 (Expected: 1)
+[PASS] Fixed benchmark content preserved: True (Expected: True)
+[PASS] Advanced active passages: 10 (Expected: 10)
+[PASS] Advanced active benchmarks: 1 (Expected: 1)
+[PASS] Benchmark key: cs27-advanced (Expected: cs27-advanced)
+[PASS] Benchmark revision: 1 (Expected: 1)
+[PASS] Fixed benchmark content preserved: True (Expected: True)
+
+=== FOUNDATION VERIFICATION SUMMARY ===
+Passed checks: 20/20
+Initial sample database verification PASSED.
+completed_typing_fixtures: 120
+fixture_character_errors: 240
+fixture_pipeline_runs: 120
+fixture_stage_logs: 720

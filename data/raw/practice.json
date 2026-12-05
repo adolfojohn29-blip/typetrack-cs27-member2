@@ -1,0 +1,10 @@
+{
+  "student_email": "seed.student01@example.com",
+  "attempt": {"mode": "practice", "duration_seconds": 60, "difficulty": "beginner"},
+  "events": [
+    {"seq": 0, "t_ms": 100, "type": "char", "char": "L"},
+    {"seq": 1, "t_ms": 300, "type": "char", "char": "x"},
+    {"seq": 2, "t_ms": 450, "type": "backspace"},
+    {"seq": 3, "t_ms": 600, "type": "char", "char": "e"}
+  ]
+}
